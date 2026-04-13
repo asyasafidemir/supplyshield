@@ -59,13 +59,20 @@ supplyshield/
 ├── README.md
 └── pytest.ini
 
-https://github.com/asyasafidemir/supplyshield.git
+Follow these steps to run the project:
+git clone https://github.com/asyasafidemir/supplyshield.git
 cd supplyshield
 
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
 
 pip install -r requirements.txt
+
+▶ Run the tool
+python -m app.main --path samples/vulnerable_project/requirements.txt
+
+🧪 Run tests
+pytest -v
 
 ▶️ Usage
 Analyze vulnerable project
